@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Intermediate Web Development Task</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>My Web Development Task</h1>
+
+<nav>
+
+<a href="#contact">Contact</a>
+
+<a href="#gallery">Gallery</a>
+
+<a href="#todo">To-Do List</a>
+
+</nav>
+
+</header>
+
+<div class="container">
+
+<section id="contact">
+
+<h2>Contact Form</h2>
+
+<form id="contactForm">
+
+<input type="text" id="name" placeholder="Full Name">
+
+<input type="email" id="email" placeholder="Email">
+
+<textarea id="message" placeholder="Message"></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<p id="formMessage"></p>
+
+</section>
+
+<section id="gallery">
+
+<h2>Image Gallery</h2>
+
+<div class="gallery">
+
+<img src="images/image1.jpg" alt="Nature">
+
+<img src="images/image2.jpg" alt="Mountains">
+
+<img src="images/image3.jpg" alt="Technology">
+
+<img src="images/image4.jpg" alt="Coding">
+
+</div>
+
+</section>
+
+<section id="todo">
+
+<h2>To-Do List</h2>
+
+<input type="text" id="taskInput" placeholder="Enter Task">
+
+<button onclick="addTask()">Add Task</button>
+
+<ul id="taskList"></ul>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
